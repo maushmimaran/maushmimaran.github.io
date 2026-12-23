@@ -5,10 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maushmi Maran</title>
   <style>
-    :root { --bg: #ffffff; --text: #1f2328; --accent: #0969da; --card: #f6f8fa; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #0d1117; --text: #e6edf3; --accent: #58a6ff; --card: #161b22; }
-    }
+    :root { --bg: #eef8ff; --text: #33475b; --heading: #1f4e70; --accent: #2a6a96; --card: #faf9f6; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
@@ -19,11 +16,12 @@
     }
     main, header, footer { max-width: 800px; margin: 0 auto; padding: 2rem 1.25rem; }
     nav a { margin-right: 1rem; }
+    h1, h2, h3 { color: var(--heading); }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     h1 { font-size: 2.5rem; margin-top: 2rem; }
     h2 { margin-bottom: 1rem; }
-    section { margin-bottom: 3rem; }
+    section { background: var(--card); padding: 1.5rem; margin-bottom: 1.5rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); }
     footer { font-size: 0.9rem; opacity: 0.7; }
   </style>
 </head>
@@ -37,13 +35,13 @@
       <a href="#contact">Contact</a>
     </nav>
     <h1>Hi, I'm Maushmi Maran 👋</h1>
-    <p>Enthiastic and artistic electrical engineering student at the University of Tennessee, Knoxville</p>
+    <p>Artistic and enthusiatic electrical engineering student at the University of Tennessee, Knoxville</p>
   </header>
 
   <main>
     <section id="about">
       <h2>About</h2>
-      <img src="headshot.jpg" alt="Headshot of Maushmi Maran" style="max-width: 100%; height: auto;">
+      <img src="headshot.jpg" style="max-width: 100%; height: auto;">
       <p>My name is Maushmi (pronounced Moe-sh-me) Maran, and I study electrical engineering at the University of Tennessee at Knoxville.<br>
          Previously, I was at Auburn University in Auburn, AL. I am interested in pursuing master's and doctoral degrees in EE, photonics, optoelectronics, or similar fields.<br>
          Outside of academics I love art, museums, reading, history, hiking in the Smokies and spending time with loved ones.</p>
@@ -53,7 +51,7 @@
       <h2>Projects</h2>
       <h3>SULI Poster from Summer '26</h3>
       <p>This is the poster that I created under the mentorship of Dr. Amanda Steinhebel and Dr. Lorenzo Fabris. I became an ORISE Virtual Symposium Finalist.</p>
-      <img src="poster1.png" alt="SULI Poster by Maushmi Maran" style="max-width: 100%; height: auto;">
+      <img src="poster1.png" style="max-width: 100%; height: auto;">
     </section>
 
     <section id="futureWork">
